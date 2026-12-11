@@ -3,6 +3,7 @@ name: Magdalena Streimelweger
 image: images/team/magdalena-streimelweger.JPG
 role: master
 affiliation: University of Vienna
+group: alum
 
 ---
 
